@@ -159,7 +159,7 @@ function Home() {
                         { id: 1, name: 'Ramesh', rating: 5, image: 'images/1.avif', text: 'Best besan barfi I have ever had! Must try!' },
                         { id: 2, name: 'Priya', rating: 4, image: 'images/3.webp', text: 'Pure, tasty local Himachali flavors - I love it!' },
                         { id: 3, name: 'Yuvraj', rating: 5, image: 'images/2.webp', text: 'Whenever I visit Hamirpur, I never miss it!' },
-                        { id: 4, name: 'Anka', rating: 5, image: 'images/4.webp', text: 'Best traditional Himachali sweets particularly besan ke barfi. Service is excellent and very well behaved shop owner and staff!! Must try Besan Ke Barfi!!' }
+                        { id: 4, name: 'Yashii', rating: 5, image: 'images/4.webp', text: 'Best traditional Himachali sweets particularly besan ke barfi. Service is excellent and very well behaved shop owner and staff!! Must try Besan Ke Barfi!!' }
                     ]} />
                     {/* <div className="reviews-cta">
                         <a className="cta-btn" href="https://g.page/r/Pandittandihaati/review" target="_blank" rel="noopener noreferrer">📝 Write a Review</a>
